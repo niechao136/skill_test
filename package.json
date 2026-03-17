@@ -1,0 +1,11 @@
+{
+  "name": "project-name",
+  "description": "Project Description",
+  "version": "1.0.0",
+  "srcversion": "1.0.0.0",
+  "frameworkversion": "v3.3.0.6",
+  "private": true,
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {}
+}
